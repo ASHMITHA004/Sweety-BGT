@@ -1,0 +1,144 @@
+
+.history-page {
+    min-height: calc(100vh - 64px);
+    padding: 40px 25px;
+    background: #f5f3fa;
+}
+
+.history-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.history-container h1 {
+    color: #493b78;
+    margin-bottom: 10px;
+}
+
+.history-subtitle {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.history-table-wrapper {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    overflow-x: auto;
+    box-shadow: 0 5px 20px rgba(50, 35, 90, 0.08);
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.history-table th {
+    background: #eeeaf6;
+    color: #493b78;
+    padding: 16px;
+}
+
+.history-table td {
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.history-table tr:hover {
+    background: #faf9fc;
+}
+
+.edit-button,
+.delete-button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 3px;
+}
+
+.edit-button {
+    background: #493b78;
+    color: white;
+}
+
+.delete-button {
+    background: #ffe6e6;
+    color: #c0392b;
+}
+
+.edit-card {
+    max-width: 520px;
+    background: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(50, 35, 90, 0.08);
+}
+
+.edit-card h2 {
+    color: #493b78;
+    margin-bottom: 20px;
+}
+
+.edit-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.edit-card label {
+    font-weight: 600;
+}
+
+.edit-card input,
+.edit-card select {
+    padding: 12px;
+    border: 1px solid #d8d2e6;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.edit-card button {
+    padding: 12px;
+    background: #493b78;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.edit-card .cancel-edit {
+    background: #e9e5f2;
+    color: #493b78;
+}
+
+.empty-history {
+    background: white;
+    padding: 50px 20px;
+    text-align: center;
+    border-radius: 14px;
+}
+
+.empty-history h2 {
+    color: #493b78;
+    margin-bottom: 10px;
+}
+
+.history-loading {
+    text-align: center;
+    padding: 50px;
+}
+
+@media (max-width: 650px) {
+    .history-page {
+        padding: 25px 12px;
+    }
+
+    .history-table th,
+    .history-table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}

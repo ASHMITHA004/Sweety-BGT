@@ -1,0 +1,86 @@
+
+.add-reading-page {
+    min-height: calc(100vh - 64px);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 45px 20px;
+    background: #f5f3fa;
+}
+
+.reading-card {
+    width: 100%;
+    max-width: 520px;
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(50, 35, 90, 0.10);
+}
+
+.reading-card h1 {
+    color: #493b78;
+    margin-bottom: 10px;
+    font-size: 27px;
+}
+
+.reading-subtitle {
+    color: #777;
+    margin-bottom: 28px;
+}
+
+.reading-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.reading-card label {
+    font-weight: 600;
+    color: #39334d;
+    margin-top: 8px;
+}
+
+.reading-card input,
+.reading-card select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d8d2e6;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.reading-card input:focus,
+.reading-card select:focus {
+    border-color: #6c55a5;
+}
+
+.reading-card button {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #493b78;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.reading-card button:hover {
+    background: #35285f;
+}
+
+.reading-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.reading-card .cancel-button {
+    background: #e9e5f2;
+    color: #493b78;
+    margin-top: 0;
+}
+
+.reading-card .cancel-button:hover {
+    background: #dcd5eb;
+}
